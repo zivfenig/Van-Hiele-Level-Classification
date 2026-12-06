@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Van Hiele Skills Research</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm academic link card, scanned from a projected QR on a phone
+   IDEA: the closing slide of the talk, carried into the pocket
+   PICTURE: three large link buttons under a quiet geometry mark
+   COLOUR and TYPE: deck's navy 1C2F45 with its orange E87722 accent; Inter
+   LAYOUT: one centred column, phone first */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121c28);--ink:light-dark(#1c2f45,#eef2f7);--muted:light-dark(#5f6b7a,#a8b3c1);--card:light-dark(#f4f7fb,#1b2838);--line:light-dark(#d5dce6,#2c3c50);--accent:#e87722}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:560px;margin:0 auto;padding:clamp(28px,6vw,56px) 20px 40px}
+.mark{display:block;width:84px;height:84px;margin:0 0 20px}
+h1{font-size:clamp(26px,6vw,34px);line-height:1.12;margin:0 0 12px;text-wrap:balance;font-weight:700}
+.by{color:var(--muted);margin:0 0 28px}
+.by b{color:var(--ink);font-weight:600}
+</style>
+<main class="wrap">
+  <svg class="mark" viewBox="0 0 84 84" aria-hidden="true">
+    <rect x="4" y="4" width="76" height="76" rx="18" fill="#1c2f45"/>
+    <polygon points="42,16 66,42 42,68 18,42" fill="none" stroke="#e87722" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="30" y="30" width="24" height="24" fill="none" stroke="#ffffff" stroke-width="4" transform="rotate(45 42 42)" opacity=".9"/>
+  </svg>
+  <h1>Automatically Inferring Teachers' Geometric Content Knowledge: A Skills-Based Approach</h1>
+  <p class="by"><b>Ziv Fenigstein</b> · AI@BGU, Ben-Gurion University · AIED 2026</p>
+
+<style>
+.links{display:grid;gap:14px}
+.links a{display:flex;align-items:center;gap:16px;min-height:76px;padding:16px 18px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);text-decoration:none;transition:transform .15s,border-color .15s}
+.links a:hover,.links a:focus-visible{border-color:var(--accent);transform:translateY(-2px);outline:none}
+.links a:focus-visible{box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 40%,transparent)}
+.ic{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:#1c2f45}
+.ic svg{width:24px;height:24px}
+.t{display:block;font-weight:600;font-size:17px}
+.d{display:block;color:var(--muted);font-size:14px}
+.arr{margin-inline-start:auto;color:var(--accent);font-weight:700;font-size:20px}
+.foot{margin-top:28px;color:var(--muted);font-size:13px}
+</style>
+  <nav class="links">
+    <a href="https://www.researchgate.net/publication/408145258_Automatically_Inferring_Teachers'_Geometric_Content_Knowledge_A_Skills_Based_Approach">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h6"/></svg></span>
+      <span><span class="t">Read the paper</span><span class="d">AIED 2026 · ResearchGate</span></span>
+      <span class="arr" aria-hidden="true">→</span>
+    </a>
+    <a href="https://github.com/zivfenig/Van-Hiele-Level-Classification">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg></span>
+      <span><span class="t">Code, data &amp; skills dictionary</span><span class="d">GitHub repository</span></span>
+      <span class="arr" aria-hidden="true">→</span>
+    </a>
+    <a href="https://ailab.ise.bgu.ac.il/index.html">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
+      <span><span class="t">AI@BGU lab</span><span class="d">Lab website</span></span>
+      <span class="arr" aria-hidden="true">→</span>
+    </a>
+  </nav>
+  <p class="foot">M.Sc. thesis · Supervised by Prof. Kobi Gal and Prof. Osama Swidan</p>
+</main>
+</body>
+</html>
